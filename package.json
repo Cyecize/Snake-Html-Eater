@@ -1,0 +1,17 @@
+{
+  "name": "snake-html-eater",
+  "version": "2.0.0",
+  "description": "A snake game that eats the HTML of any web page.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "test": "node scripts/test-e2e.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0"
+  }
+}

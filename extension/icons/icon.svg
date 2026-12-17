@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d2738"/>
+      <stop offset="1" stop-color="#0c1018"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f6e5c"/>
+      <stop offset="0.6" stop-color="#1fa67a"/>
+      <stop offset="1" stop-color="#3ddc84"/>
+    </linearGradient>
+    <radialGradient id="head" cx="0.4" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#b9f6ca"/>
+      <stop offset="0.4" stop-color="#3ddc84"/>
+      <stop offset="1" stop-color="#1fa67a"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <path d="M22 100 C 22 70, 56 82, 58 62 S 40 40, 66 34" fill="none" stroke="rgba(0,0,0,0.35)" stroke-width="17" stroke-linecap="round" transform="translate(2 4)"/>
+  <path d="M22 100 C 22 70, 56 82, 58 62 S 40 40, 66 34" fill="none" stroke="url(#body)" stroke-width="17" stroke-linecap="round"/>
+  <ellipse cx="70" cy="33" rx="15" ry="13" fill="url(#head)"/>
+  <circle cx="72" cy="27" r="4.6" fill="#fff"/>
+  <circle cx="73.6" cy="27" r="2.3" fill="#102a1f"/>
+  <path d="M84 36 l8 0 l4 -3 m-4 3 l4 3" stroke="#ff3b5c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  <text x="91" y="92" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-weight="900" font-size="26" fill="#ffd166">&lt;/&gt;</text>
+</svg>
